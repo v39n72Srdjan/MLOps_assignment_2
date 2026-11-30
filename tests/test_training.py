@@ -7,7 +7,7 @@ from app import train
 from data.generate_data import DATASETS, FEATURE_COLUMNS, TARGET_COLUMN, generate_data
 
 # A model must reach at least this accuracy on data from its own distribution.
-MIN_IN_DOMAIN_ACCURACY = 0.8
+MIN_IN_DOMAIN_ACCURACY = 0.99
 
 
 def test_dataset_generation_structure(tmp_path):
